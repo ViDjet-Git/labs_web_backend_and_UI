@@ -21,7 +21,6 @@ function Home() {
     navigate('/login');
   }
   const token = RegisteredUser.token;
-  console.log('Token:', token);
 
   useEffect(() => {
     const socket = new WebSocket(`ws://localhost:8000/ws/online-users/?token=${token}`);
